@@ -1,0 +1,5 @@
+n = input()
+raj = set(map(int,input().split()))
+b = input()
+at = set(map(int,input().split()))
+print (len(raj | at))
